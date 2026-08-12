@@ -1,0 +1,17 @@
+class Hewan : 
+    def __init__(self, nama) :
+        self.nama = nama
+    def bersuara(self) :
+        pass
+class Kucing(Hewan) :
+    def bersuara(self) :
+        return f"{self.nama} bilang: Meow!"
+class Anjing(Hewan) :
+    def bersuara(self) :
+        return f"{self.nama} bilang: Guk Guk!"
+# membuat object
+kucing1 = Kucing("milo")
+anjing1 = Anjing("hachiko")
+# menjalankan method
+print(kucing1.bersuara())
+print(anjing1.bersuara())
